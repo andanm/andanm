@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Andan M — Lead, Compensation &amp; Revenue Operations at InMobi" width="100%">
+</p>
+
 ### Hi there 👋
 
 I'm **Andan M**, **Lead – Compensation & Revenue Operations at InMobi** 🚀, based in Bengaluru. I have nearly 8 years of experience across **GTM Strategy & Revenue Planning**, **Sales Compensation Design & Governance**, and **Revenue Operations**. Before InMobi, I worked at **Mindtickle**, **Kaseya** and **INDO-MIM**, connecting revenue targets, capacity, quotas and incentive plans with the data and systems that pay them out.
