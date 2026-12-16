@@ -1,38 +1,43 @@
 ### Hi there 👋
 
-I'm a **Senior GTM Analyst at Mindtickle** 🚀 with 6+ years of experience in **Revenue Operations**, **Sales Compensation Design**, and **Strategic GTM Planning**. I’ve previously driven impact at **Kaseya** 🌟 and **INDO-MIM** 🏆 by aligning data insights with growth strategies across Sales, Finance, and Enablement teams.
+I'm **Andan M**, **Lead – Compensation & Revenue Operations at InMobi** 🚀, based in Bengaluru. I have nearly 8 years of experience across **GTM Strategy & Revenue Planning**, **Sales Compensation Design & Governance**, and **Revenue Operations**. Before InMobi, I worked at **Mindtickle**, **Kaseya** and **INDO-MIM**, connecting revenue targets, capacity, quotas and incentive plans with the data and systems that pay them out.
+
+🌐 **Portfolio:** [andanm.github.io/portfolio](https://andanm.github.io/portfolio/)
 
 ---
 
-- 🔭 **Current Role**: Senior GTM Analyst @ Mindtickle  
-- 🌱 **What I’m Passionate About**: Designing data-backed compensation plans, driving scalable GTM strategies, and enabling smarter decision-making  
-- 💬 **Talk to Me About**: RevOps, Business Development, Salesforce, Everstage, CaptivateIQ, and Python basics  
-- 📫 **LinkedIn**: [linkedin.com/in/andan-m](https://www.linkedin.com/in/andan-m/)  
-- ⚡ **Fun Fact**: Music is my stress-buster and go-to productivity booster 🎶  
-- 🎙️ **Hobbies**: Voice-over work, exploring tech trends, and deep web browsing  
+- 🔭 **Current Role**: Lead – Compensation & Revenue Operations @ InMobi
+- 🌱 **What I Focus On**: Incentive plans that drive the right seller behavior, GTM plans where targets, capacity, quotas and pay line up, and comp operations that scale
+- 💬 **Talk to Me About**: Sales comp design, GTM capacity & quota planning, CaptivateIQ, Everstage, Salesforce, Power BI
+- 📫 **LinkedIn**: [linkedin.com/in/andan-m](https://www.linkedin.com/in/andan-m/)
+- ⚡ **Fun Fact**: Music is my stress-buster and go-to productivity booster 🎶
+- 🎙️ **Hobbies**: Voice-over work and writing short poems (*kavanas*) in Kannada ✍️
 
 ---
 
-### 📊 What I Focus On
+### 📊 What I Work On
 
-#### 🚀 **GTM & Compensation Strategy**
-- Led end-to-end global comp plan rollout for 100+ GTM reps  
-- Supported quota deployment and territory realignment  
-- Benchmarked incentive structures to ensure market competitiveness  
+#### 🚀 GTM & Compensation Strategy
+- Supported compensation plans for **360+ sales professionals** across Kaseya, Mindtickle and InMobi
+- Led GTM capacity planning and quota deployment during fiscal planning cycles
+- Modelled incentive weightages for New Logo, Expansion and Hybrid sellers, and extended plans to Pre-Sales, BDR and Solution Consulting
 
-#### 📈 **Performance Analytics & Executive Reporting**
-- Built Power BI dashboards for sales comp transparency  
-- Presented insights to leadership for strategic course corrections  
-- Conducted win-loss and pipeline analysis to inform GTM moves  
+#### 🛡️ Compensation Governance & Automation
+- Built SIP Terms & Conditions with Finance and Legal, and rolled them out to GTM teams
+- Automated individual plan documents: **1 refresh now updates all 21**, instead of 21 manual edits
+- Set up validation controls and audit frameworks for commission calculations and payouts
 
-#### 🤝 **Cross-functional Impact**
-- Streamlined workflows across Sales, Finance, and Enablement  
-- Launched SPIFF programs and communication plans to boost rep ramp  
-- Delivered compliance-ready frameworks for audit and governance  
+#### 📈 Analytics & Executive Reporting
+- Built Power BI dashboards for commission payouts, trends, exceptions and payout simulation
+- Reconciled ARR with Finance and produced executive reporting and QBR insights
 
 ---
 
-> But feel free to connect — I’m always open to sharing knowledge, exploring collaboration, and geeking out over RevOps and data strategy.
+### 🧰 Toolkit
+**Comp & GTM systems:** CaptivateIQ · Everstage · SPIFF · Salesforce
+**Analytics:** Excel · Power BI · Google Sheets
+**Technical (working knowledge):** SQL · Python
 
+---
 
-🚀 **Let’s connect and amplify the data-driven journey together!**
+🤝 Always happy to talk RevOps, sales comp and GTM planning. [Let's connect on LinkedIn](https://www.linkedin.com/in/andan-m/).
